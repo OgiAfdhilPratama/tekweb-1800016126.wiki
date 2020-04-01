@@ -83,4 +83,49 @@
 28. tampilan seperti gambar dibawah ini
 <img width="960" alt="27" src="https://user-images.githubusercontent.com/62319376/78142948-c425a680-7457-11ea-88f8-f2ffb42dde79.png">
 
+29. langkah selanjutnya adalah kita akan menginstal bootstrapnya. caranya adalah npm install --save @ng-bootstrap/ng-bootstrap. tunggu beberapa saat
+<img width="960" alt="28" src="https://user-images.githubusercontent.com/62319376/78161251-5eddaf80-746f-11ea-9a28-a2d466d07e38.png">
+
+30. lalu tambahkan di app.module.ts yang bewarna kotak merah menggunakan sublime text
+<img width="960" alt="29" src="https://user-images.githubusercontent.com/62319376/78161268-64d39080-746f-11ea-8b32-30cce8279f54.png">
+
+31.selanjutnya adalah kita download file boostrap 4.0 diinternet. jika sudah download ambil file di dist kemudian bootstrap.css copy file tersebut
+<img width="960" alt="30" src="https://user-images.githubusercontent.com/62319376/78161277-68671780-746f-11ea-84a6-ebd97ff5c1b2.png">
+
+32.selanjutnya letakkan di file assets pada file bootstrap.css nya
+<img width="960" alt="31" src="https://user-images.githubusercontent.com/62319376/78161284-6b620800-746f-11ea-8927-dd15d92b1480.png">
+
+33. lalu edit kan di file style.css menggunakan sublime text ikuti seperti gambar kotak bewarna merah dibawah ini
+<img width="960" alt="32" src="https://user-images.githubusercontent.com/62319376/78161290-6d2bcb80-746f-11ea-82dd-38d2b4488d00.png">
+
+34. setelah itu copy kodingan diinternet pada situs getbootsrap dan pilih navbar seperti gambar dibawah ini
+<img width="960" alt="33" src="https://user-images.githubusercontent.com/62319376/78161297-6e5cf880-746f-11ea-941f-cd4446fc3b60.png">
+
+35. kemudian paste kan di file halaman-utama2.html menggunakan sublime text
+<img width="960" alt="34" src="https://user-images.githubusercontent.com/62319376/78161304-7026bc00-746f-11ea-9bfa-87bbb378a7d7.png">
+
+36. lalu copy kan lg untuk home,student,dan teacher pada html nya. bootsrap yang digunakan adalah jumbotron
+<img width="960" alt="35" src="https://user-images.githubusercontent.com/62319376/78161313-7321ac80-746f-11ea-8725-b04d5db7cd2c.png">
+
+37 paste kan pada file home.component.html seperti gambar dibawah ini
+<img width="960" alt="36" src="https://user-images.githubusercontent.com/62319376/78161317-7452d980-746f-11ea-94c2-183c5f3f5466.png">
+
+38.pastekan juga pada file student.component.html
+<img width="960" alt="37" src="https://user-images.githubusercontent.com/62319376/78161320-761c9d00-746f-11ea-8b1e-ca25b65d5dac.png">
+
+39. pastekan juga pada file teacher.component.html
+<img width="960" alt="38" src="https://user-images.githubusercontent.com/62319376/78161321-774dca00-746f-11ea-8a64-defec8fb2e71.png">
+
+40. maka tampilannya seperti ini untuk localhost:4200
+<img width="960" alt="39" src="https://user-images.githubusercontent.com/62319376/78161322-79178d80-746f-11ea-95ac-efba6f265f05.png">
+
+41. tampilannya untuk Home atau localhost:4200/home
+<img width="960" alt="40" src="https://user-images.githubusercontent.com/62319376/78161325-7a48ba80-746f-11ea-85b0-db537731966b.png">
+
+42. tampilannya untuk Student atau localhost:4200/student
+<img width="960" alt="41" src="https://user-images.githubusercontent.com/62319376/78161328-7b79e780-746f-11ea-8161-27cc76ccee5d.png">
+
+43. tampilannya untuk teacher atau localhost:4200/teacher
+<img width="960" alt="42" src="https://user-images.githubusercontent.com/62319376/78161338-7cab1480-746f-11ea-9920-8897ffc3beb8.png">
+
 
