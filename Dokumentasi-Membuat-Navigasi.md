@@ -83,7 +83,7 @@
 28. tampilan seperti gambar dibawah ini
 <img width="960" alt="27" src="https://user-images.githubusercontent.com/62319376/78142948-c425a680-7457-11ea-88f8-f2ffb42dde79.png">
 
-29. langkah selanjutnya adalah kita akan menginstal bootstrapnya. caranya adalah npm install --save @ng-bootstrap/ng-bootstrap. tunggu beberapa saat
+29. langkah selanjutnya adalah kita akan menginstal bootstrapnya. caranya adalah buka git bash nya lalu ketik npm install --save @ng-bootstrap/ng-bootstrap. tunggu beberapa saat
 <img width="960" alt="28" src="https://user-images.githubusercontent.com/62319376/78161251-5eddaf80-746f-11ea-9a28-a2d466d07e38.png">
 
 30. lalu tambahkan di app.module.ts yang bewarna kotak merah menggunakan sublime text
